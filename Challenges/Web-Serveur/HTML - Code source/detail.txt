@@ -1,0 +1,8 @@
+En commençant le challenge on tombe sur une page web où l'on peut rentrer un mot de passe pour se connecter.
+(image 1)
+
+En inspectant la page on obtient un merveilleux message d'accueil : (image 2)
+
+mais surtout le mot de passe : (image 3)
+
+flag : nZ^&@q5&sjJHev0
