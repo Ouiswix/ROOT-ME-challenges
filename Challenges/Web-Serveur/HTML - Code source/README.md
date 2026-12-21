@@ -1,8 +1,24 @@
-En commençant le challenge on tombe sur une page web où l'on peut rentrer un mot de passe pour se connecter.
-(img1.png)
+# HTML - Code source
 
-En inspectant la page on obtient un merveilleux message d'accueil : (img2.png)
+En commençant le challenge, on arrive sur une page web qui nous demande de saisir un mot de passe pour se connecter.
 
-mais surtout le mot de passe : (img3.png)
+![Page de connexion](img1.png)
 
-flag : nZ^&@q5&sjJHev0
+
+
+En inspectant la page on obtient un merveilleux message d'accueil :
+
+![Message d'accueil](img2.png)
+
+
+
+Mais surtout on retrouve le mot de passe juste en dessous :
+
+![Mot de passe](img3.png)
+
+
+
+Flag :
+```text
+nZ^&@q5&sjJHev0
+```
