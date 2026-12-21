@@ -19,6 +19,4 @@ Mais surtout on retrouve le mot de passe juste en dessous :
 
 
 Flag :
-```text
-nZ^&@q5&sjJHev0
-```
+|| nZ^&@q5&sjJHev0 ||
