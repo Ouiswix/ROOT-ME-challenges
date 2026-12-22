@@ -9,10 +9,11 @@ On sait que le mot de passe est faible donc rien de compliquer.
 Ensuite le commentaire "Si si, ca arrive" nous informe que cela doit etre quelque chose de vraiment stupide.
 
 
-Alors j'ai testé, pas longtemps mais j'ai testé. 
-D'abord nom d'utilisateur test et mot de passe test. 
-(Spoiler ça n'a pas marché) Après j'ai mis admin et password. 
-Ensuite admin et 1234. Et enfin admin et admin.
+Alors j'ai testé, pas longtemps mais j'ai testé.  
+D'abord nom d'utilisateur test et mot de passe test.  
+(Spoiler ça n'a pas marché) Après j'ai mis admin et password.  
+Ensuite admin et 1234. Et enfin admin et admin.  
+  
 ET ÇA A MARCHÉ !!!
 
 
@@ -22,3 +23,5 @@ ET ÇA A MARCHÉ !!!
 
 Flag :
 <details>admin</details>
+
+P-S : Avec du recul je pense que la méthode de résolution attendu était de brute force le mot de passe avec des bases de données de mot de passe type comme rockyou.txt
