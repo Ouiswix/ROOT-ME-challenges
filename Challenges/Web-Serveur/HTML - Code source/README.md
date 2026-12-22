@@ -17,6 +17,6 @@ Mais surtout on retrouve le mot de passe juste en dessous :
 ![Mot de passe](img3.png)
 
 
-
-Flag :
-<details>nZ^&@q5&sjJHev0</details>
+<details>
+  <summary>Cliquez pour révéler le Flag</summary>
+  `nZ^&@q5&sjJHev0`
