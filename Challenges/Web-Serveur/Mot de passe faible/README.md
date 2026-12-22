@@ -15,7 +15,8 @@ D'abord nom d'utilisateur test et mot de passe test.
 (Spoiler ça n'a pas marché)  
   
 Après j'ai mis admin et password.  
-Ensuite admin et 1234. Et enfin admin et admin.  
+Ensuite admin et 1234.  
+Et enfin admin et admin.  
   
 ET ÇA A MARCHÉ !!!
 
@@ -23,8 +24,11 @@ ET ÇA A MARCHÉ !!!
 ![Mot de passe](img2.png)
 
 
+<details>
+  <summary>Cliquez pour révéler le Flag</summary>
+  
+  `admin`
+</details>
 
-> **Flag :** `admin`
-
-
+  
 P-S : Avec du recul je pense que la méthode de résolution attendu était de brute force le mot de passe avec des bases de données de mot de passe type comme rockyou.txt
