@@ -24,7 +24,7 @@ ET ÇA A MARCHÉ !!!
 
 
 
-Flag :
-<details>admin</details>
+> **Flag :** `admin`
+
 
 P-S : Avec du recul je pense que la méthode de résolution attendu était de brute force le mot de passe avec des bases de données de mot de passe type comme rockyou.txt
