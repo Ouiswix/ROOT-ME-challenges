@@ -8,14 +8,13 @@ Le titre et le commentaire de ce challenge sont important.
 On sait que le mot de passe est faible donc rien de compliquer.
 Ensuite le commentaire "Si si, ca arrive" nous informe que cela doit etre quelque chose de vraiment stupide.
 
-Alors j'ai testé, pas longtemps mais j'ai testé.
-D'abord nom d'utilisateur test et mot de passe test.
-(spoiler ça n'a pas marché)
-Après j'ai mis admin et password.
-Ensuite admin et 1234.
-et enfin admin et admin.
 
-ET CA A MARCHE
+Alors j'ai testé, pas longtemps mais j'ai testé. 
+D'abord nom d'utilisateur test et mot de passe test. 
+(Spoiler ça n'a pas marché) Après j'ai mis admin et password. 
+Ensuite admin et 1234. Et enfin admin et admin.
+ET ÇA A MARCHÉ !!!
+
 
 ![Mot de passe](img2.png)
 
